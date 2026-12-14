@@ -1,7 +1,7 @@
 # Cell-temperature forecasting, uncertainty calibration and risk-based current derating: a multi-dataset benchmark
 
-Code and processed results for the manuscript
-"<TITLE — to be finalised>" (<AUTHORS>, <JOURNAL>, <YEAR>). DOI of this archive: <ZENODO DOI>.
+Code and processed results for a manuscript in preparation by Riad Mahamud Piash and Md Mainul Islam.
+The article reference will be added here once it is published. To cite this archive, see `CITATION.cff`.
 
 The repository reproduces every number, table and figure in the paper from the public raw datasets.
 Nothing here is a deployed battery-management function; all control results are PyBaMM simulations.

@@ -5,10 +5,7 @@
   "license": "MIT",
   "keywords": ["lithium-ion battery", "temperature forecasting", "conformal prediction", "thermal risk", "current derating", "PyBaMM"],
   "creators": [
-    {"name": "<FAMILY NAME>, <GIVEN NAME>", "affiliation": "<AFFILIATION>"},
-    {"name": "Islam, Mainul", "affiliation": "<AFFILIATION>"}
-  ],
-  "related_identifiers": [
-    {"identifier": "<ARTICLE DOI>", "relation": "isSupplementTo", "resource_type": "publication-article"}
+    {"name": "Piash, Riad Mahamud", "affiliation": "Department of Mechanical Engineering, Dhaka University of Engineering & Technology, Gazipur, Bangladesh", "orcid": "0009-0004-5309-5522"},
+    {"name": "Islam, Md Mainul", "affiliation": "University of Southern Queensland, Australia"}
   ]
 }

@@ -1,25 +1,15 @@
 cff-version: 1.2.0
-message: "If you use this code or the processed results, please cite the article and this archive."
+message: "If you use this code or the processed results, please cite this archive."
 title: "Cell-temperature forecasting, uncertainty calibration and risk-based current derating: code and results"
 version: "1.0.0"
-date-released: "2026-12-31"   # update on release
+date-released: "2026-12-14"
 license: MIT
-doi: "10.5281/zenodo.XXXXXXX"  # filled in after the Zenodo release
+repository-code: "https://github.com/rmpiash3/battery-temperature-forecasting-benchmark"
 authors:
-  - family-names: "<FAMILY NAME>"
-    given-names: "<GIVEN NAME>"
-    affiliation: "<AFFILIATION>"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Piash"
+    given-names: "Riad Mahamud"
+    affiliation: "Department of Mechanical Engineering, Dhaka University of Engineering & Technology, Gazipur, Bangladesh"
+    orcid: "https://orcid.org/0009-0004-5309-5522"
   - family-names: "Islam"
-    given-names: "Mainul"
-    affiliation: "<AFFILIATION>"
-preferred-citation:
-  type: article
-  title: "<ARTICLE TITLE>"
-  journal: "<JOURNAL>"
-  year: 2027
-  authors:
-    - family-names: "<FAMILY NAME>"
-      given-names: "<GIVEN NAME>"
-    - family-names: "Islam"
-      given-names: "Mainul"
+    given-names: "Md Mainul"
+    affiliation: "University of Southern Queensland, Australia"
