@@ -4,6 +4,7 @@ title: "Cell-temperature forecasting, uncertainty calibration and risk-based cur
 version: "1.0.0"
 date-released: "2026-12-14"
 license: MIT
+doi: "10.5281/zenodo.25175135"
 repository-code: "https://github.com/rmpiash3/battery-temperature-forecasting-benchmark"
 authors:
   - family-names: "Piash"
