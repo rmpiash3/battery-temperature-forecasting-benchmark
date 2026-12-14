@@ -1,0 +1,13 @@
+# raw data (not redistributed) and large intermediates
+03_CALCE_selected_thermal_drive/
+04_Oxford_energy_trading_degradation/
+09_preprocessed_calce/
+*.pkl
+*.pt
+src/**/risk_rows_*.csv
+src/**/predictions_*.csv
+__pycache__/
+*.pyc
+.venv/
+# marker written by export_public_repo.py
+.built_by_export_public_repo

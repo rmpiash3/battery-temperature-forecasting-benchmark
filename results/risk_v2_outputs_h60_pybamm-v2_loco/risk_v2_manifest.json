@@ -1,0 +1,36 @@
+{
+  "model": "adaptive gate, seed 42, cross-cell",
+  "horizon_s": 60,
+  "pybamm": "v2",
+  "weights": {
+    "ridge": 0.0,
+    "hist_gradient_boosting": 0.6,
+    "extra_trees": 0.25,
+    "persistence": 0.0,
+    "thermal_slope": 0.15
+  },
+  "conformal_q90_C": 0.05523313862234147,
+  "ood_threshold": 1.5925341844558716,
+  "ambient_threshold_C": 28.100000381469727,
+  "std_scale_conformal90_oxford_valcell": 0.7093716637040681,
+  "persistence_conformal_q90_valcell_C": 0.0819311141967773,
+  "std_scale_conformal90_oxford": 0.7844801099743622,
+  "persistence_conformal_q90_C": 0.26688842773437504,
+  "oxford_scale_source": "loco",
+  "std_scale_conformal90_pybamm_calib": 8.162138365243297,
+  "persistence_conformal_q90_pybamm_calib_C": 2.437572479248047,
+  "tri_formula": "0.45*P + 0.35*sig((UCB90-45)/3) + 0.15*sig((UCB90-50)/3) + 0.05*sig((std-3)/2)",
+  "tri_bands": {
+    "low": "<=0.25",
+    "watch": "0.25-0.50",
+    "warning": "0.50-0.75",
+    "critical": ">0.75"
+  },
+  "thresholds_C": {
+    "safe": 45.0,
+    "caution": 50.0,
+    "alert": 55.0
+  },
+  "isotonic": "fitted on PyBaMM v2 calib scenarios (24), applied to all sets; PyBaMM metrics reported on the 24 test scenarios",
+  "pybamm_capacity_Ah": 5.0
+}

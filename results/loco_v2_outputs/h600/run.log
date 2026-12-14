@@ -1,0 +1,56 @@
+[     4s] frame ready
+[     4s] LOCO fold BMP_cell1: test ['BMP_cell1'] val ['BMR_cell1'] train ['BMP_cell2', 'BMR_cell2', 'SPM_cell1', 'SPM_cell2']
+[    58s]    gru 53s
+[    91s]    lstm 33s
+[   366s]    transformer 275s
+[   417s]    physics_gru 51s
+[   428s]    persistence 0.137  ET 0.078  transformer 0.074  gate 0.081
+[   428s] LOCO fold BMP_cell2: test ['BMP_cell2'] val ['BMR_cell2'] train ['BMP_cell1', 'BMR_cell1', 'SPM_cell1', 'SPM_cell2']
+[   476s]    gru 47s
+[   510s]    lstm 33s
+[   782s]    transformer 273s
+[   834s]    physics_gru 51s
+[   845s]    persistence 0.143  ET 0.103  transformer 0.096  gate 0.101
+[   845s] LOCO fold BMR_cell1: test ['BMR_cell1'] val ['SPM_cell1'] train ['BMP_cell1', 'BMP_cell2', 'BMR_cell2', 'SPM_cell2']
+[   893s]    gru 47s
+[   926s]    lstm 33s
+[  1199s]    transformer 274s
+[  1250s]    physics_gru 51s
+[  1262s]    persistence 1.102  ET 0.413  transformer 0.416  gate 0.822
+[  1262s] LOCO fold BMR_cell2: test ['BMR_cell2'] val ['SPM_cell2'] train ['BMP_cell1', 'BMP_cell2', 'BMR_cell1', 'SPM_cell1']
+[  1310s]    gru 48s
+[  1344s]    lstm 34s
+[  1618s]    transformer 275s
+[  1670s]    physics_gru 51s
+[  1681s]    persistence 1.196  ET 0.295  transformer 0.322  gate 0.785
+[  1681s] LOCO fold SPM_cell1: test ['SPM_cell1'] val ['BMP_cell1'] train ['BMP_cell2', 'BMR_cell1', 'BMR_cell2', 'SPM_cell2']
+[  1729s]    gru 47s
+[  1762s]    lstm 33s
+[  2036s]    transformer 274s
+[  2087s]    physics_gru 51s
+[  2098s]    persistence 0.217  ET 0.159  transformer 0.170  gate 0.157
+[  2098s] LOCO fold SPM_cell2: test ['SPM_cell2'] val ['BMP_cell2'] train ['BMP_cell1', 'BMR_cell1', 'BMR_cell2', 'SPM_cell1']
+[  2146s]    gru 47s
+[  2180s]    lstm 33s
+[  2378s]    transformer 199s
+[  2406s]    physics_gru 28s
+[  2412s]    persistence 0.227  ET 0.136  transformer 0.139  gate 0.126
+[  2412s] LOPO fold BMP: test ['BMP_cell1', 'BMP_cell2'] val ['BMR_cell1'] train ['BMR_cell2', 'SPM_cell1', 'SPM_cell2']
+[  2436s]    gru 24s
+[  2453s]    lstm 17s
+[  2639s]    transformer 187s
+[  2666s]    physics_gru 27s
+[  2672s]    persistence 0.144  ET 0.111  transformer 0.087  gate 0.095
+[  2672s] LOPO fold BMR: test ['BMR_cell1', 'BMR_cell2'] val ['SPM_cell1'] train ['BMP_cell1', 'BMP_cell2', 'SPM_cell2']
+[  2696s]    gru 24s
+[  2713s]    lstm 17s
+[  2902s]    transformer 189s
+[  2931s]    physics_gru 29s
+[  2936s]    persistence 1.134  ET 0.927  transformer 0.893  gate 0.969
+[  2936s] LOPO fold SPM: test ['SPM_cell1', 'SPM_cell2'] val ['BMP_cell1'] train ['BMP_cell2', 'BMR_cell1', 'BMR_cell2']
+[  2961s]    gru 24s
+[  2977s]    lstm 17s
+[  3161s]    transformer 184s
+[  3188s]    physics_gru 27s
+[  3193s]    persistence 0.221  ET 0.212  transformer 0.281  gate 0.196
+[  3193s] done

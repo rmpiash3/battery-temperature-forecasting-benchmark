@@ -1,0 +1,23 @@
+A pb2_018 h x0.31: tau true 2633 s, A1 2621 s, A2 1955 s (4 s)
+A pb2_014 h x0.33: tau true 2441 s, A1 2382 s, A2 1185 s (5 s)
+A pb2_006 h x0.42: tau true 1918 s, A1 1911 s, A2 1658 s (4 s)
+A pb2_008 h x0.50: tau true 1605 s, A1 1598 s, A2 1360 s (5 s)
+A pb2_007 h x0.52: tau true 1540 s, A1 1497 s, A2 1161 s (5 s)
+A pb2_012 h x0.59: tau true 1375 s, A1 1448 s, A2 766 s (8 s)
+A pb2_037 h x0.64: tau true 1269 s, A1 1267 s, A2 1140 s (4 s)
+A pb2_015 h x0.75: tau true 1078 s, A1 1134 s, A2 767 s (6 s)
+A pb2_002 h x0.83: tau true 965 s, A1 969 s, A2 699 s (5 s)
+A pb2_010 h x0.97: tau true 828 s, A1 828 s, A2 646 s (6 s)
+A pb2_029 h x1.26: tau true 641 s, A1 650 s, A2 391 s (14 s)
+A pb2_040 h x1.45: tau true 555 s, A1 554 s, A2 339 s (6 s)
+B oxford BMP_cell1: tau 6294 s, R 1.78 mOhm, r2 0.19
+B oxford BMP_cell2: tau 7902 s, R 1.73 mOhm, r2 0.18
+B oxford BMR_cell1: tau 4092 s, R 3.04 mOhm, r2 0.18
+B oxford BMR_cell2: tau 4082 s, R 3.28 mOhm, r2 0.16
+B oxford SPM_cell1: tau 11104 s, R 1.37 mOhm, r2 0.11
+B oxford SPM_cell2: tau 7911 s, R 1.67 mOhm, r2 0.15
+B calce: tau 356325498936690816 s, R 8.2 mOhm, r2 0.00
+B calce no skip: tau 5777 s, R 90.6 mOhm, r2 0.01
+C oxford_test_cells: tau_eff median 3738 s (p5-p95 308-55168), mcp_eff median 2774.2 J/K
+C calce_cx2_4: tau_eff median 29 s (p5-p95 4-1147), mcp_eff median 8.8 J/K
+C pybamm_test: tau_eff median 2339 s (p5-p95 40-13550), mcp_eff median 182.2 J/K

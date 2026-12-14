@@ -1,0 +1,3 @@
+dataset,held_out_cell,n_windows,rmse_dT_300s_model_C,rmse_dT_300s_no_change_C
+oxford,BMR_cell2,19483,0.6282218906207394,0.684104502557041
+oxford,SPM_cell2,102979,0.11616986044972778,0.11841054410636072

@@ -1,0 +1,30 @@
+{
+  "horizon": 600,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 8,
+  "n_train": 120000,
+  "n_eval": 40000,
+  "quick": false,
+  "features": [
+    "cell_temperature_C",
+    "ambient_temperature_C",
+    "temp_delta_ambient_C",
+    "voltage_V",
+    "c_rate",
+    "c_rate_abs",
+    "c_rate_ma_5min",
+    "c_rate_rms_5min",
+    "temp_ma_5min",
+    "dT_dt_60s_C_per_s",
+    "dT_dt_5min_C_per_s",
+    "heat_proxy_W_per_Ah",
+    "heat_proxy_ma_5min"
+  ],
+  "seq_len": 16,
+  "grid_s": 30.0,
+  "torch": "2.15.0+cpu"
+}

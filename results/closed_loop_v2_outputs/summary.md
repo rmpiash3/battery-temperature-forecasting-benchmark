@@ -1,0 +1,53 @@
+# Closed-loop v2 summary
+
+```
+    scenario_id           policy         status  charge_time_min  peak_T_C  seconds_ge_45C  seconds_ge_50C  seconds_ge_55C  mean_factor  first_step_factor  first_step_ucb90_C
+ cl_2C_25C_h1.0      no_derating reached_target            24.00     55.81         1079.97          689.97          240.00         1.00               1.00               25.09
+ cl_2C_25C_h1.0         fixed_80 reached_target            27.00     47.82          570.02            0.00            0.00         0.80               0.80               25.09
+ cl_2C_25C_h1.0 measured_T_steps reached_target            25.50     50.02          989.94           62.00            0.00         0.86               1.00               25.09
+ cl_2C_25C_h1.0 measured_T_early reached_target            27.50     45.47          720.00            0.00            0.00         0.77               1.00               25.09
+ cl_2C_25C_h1.0      ucb90_steps reached_target            25.50     49.92          989.91            0.00            0.00         0.87               1.00               25.09
+ cl_2C_25C_h1.0     tri_adaptive reached_target            26.50     46.47          840.03            0.00            0.00         0.82               0.99               25.09
+cl_2C_25C_h0.35      no_derating reached_target            22.50     67.61         1079.95          989.95          899.95         1.00               1.00               25.09
+cl_2C_25C_h0.35         fixed_80 reached_target            26.00     58.22         1050.02          870.02          690.02         0.80               0.80               25.09
+cl_2C_25C_h0.35 measured_T_steps reached_target            27.50     55.18         1380.03         1200.03          750.03         0.66               1.00               25.09
+cl_2C_25C_h0.35 measured_T_early reached_target            29.50     52.38         1440.04         1110.04            0.00         0.62               1.00               25.09
+cl_2C_25C_h0.35      ucb90_steps reached_target            27.50     55.83         1380.00         1200.00          780.00         0.68               1.00               25.09
+cl_2C_25C_h0.35     tri_adaptive reached_target            31.00     51.19         1529.95          809.95            0.00         0.59               0.99               25.09
+ cl_2C_35C_h1.0      no_derating reached_target            23.00     64.83         1229.98         1139.98         1019.98         1.00               1.00               35.22
+ cl_2C_35C_h1.0         fixed_80 reached_target            26.00     56.36         1290.02         1050.02          360.02         0.80               0.80               35.22
+ cl_2C_35C_h1.0 measured_T_steps reached_target            27.50     52.61         1500.03         1230.03            0.00         0.71               1.00               35.22
+ cl_2C_35C_h1.0 measured_T_early reached_target            29.50     50.11         1560.01          300.01            0.00         0.66               1.00               35.22
+ cl_2C_35C_h1.0      ucb90_steps reached_target            27.50     52.49         1500.00         1170.00            0.00         0.72               1.00               35.22
+ cl_2C_35C_h1.0     tri_adaptive reached_target            31.50     48.07         1710.00            0.00            0.00         0.59               0.99               35.22
+cl_2C_35C_h0.35      no_derating reached_target            22.00     76.15         1170.02         1110.02         1020.02         1.00               1.00               35.22
+cl_2C_35C_h0.35         fixed_80 reached_target            25.50     66.32         1289.97         1139.97          959.97         0.80               0.80               35.22
+cl_2C_35C_h0.35 measured_T_steps reached_target            30.50     59.04         1680.00         1560.00         1260.00         0.59               1.00               35.22
+cl_2C_35C_h0.35 measured_T_early reached_target            32.50     57.27         1740.02         1530.02          660.02         0.56               1.00               35.22
+cl_2C_35C_h0.35      ucb90_steps reached_target            30.50     58.83         1680.00         1530.00         1230.00         0.59               1.00               35.22
+cl_2C_35C_h0.35     tri_adaptive reached_target            35.50     54.78         1950.00         1560.00            0.00         0.51               0.99               35.22
+ cl_3C_25C_h1.0      no_derating reached_target            23.00     63.47         1230.00         1080.00          780.00         1.00               1.00               25.09
+ cl_3C_25C_h1.0         fixed_80 reached_target            23.00     62.83         1200.00         1050.00          750.00         0.80               0.80               25.09
+ cl_3C_25C_h1.0 measured_T_steps reached_target            24.50     55.48         1289.99          929.99          329.99         0.70               1.00               25.09
+ cl_3C_25C_h1.0 measured_T_early reached_target            25.50     50.97         1230.02          750.02            0.00         0.63               1.00               25.09
+ cl_3C_25C_h1.0      ucb90_steps reached_target            24.50     55.53         1290.02          960.02          360.02         0.71               1.00               25.09
+ cl_3C_25C_h1.0     tri_adaptive reached_target            26.50     51.49         1229.97          779.97            0.00         0.63               0.99               25.09
+cl_3C_25C_h0.35      no_derating reached_target            22.00     78.39         1170.00         1140.00         1080.00         1.00               1.00               25.09
+cl_3C_25C_h0.35         fixed_80 reached_target            22.00     77.43         1170.00         1110.00         1050.00         0.80               0.80               25.09
+cl_3C_25C_h0.35 measured_T_steps reached_target            24.50     65.46         1319.98         1289.98         1199.98         0.58               1.00               25.09
+cl_3C_25C_h0.35 measured_T_early reached_target            25.00     63.87         1350.02         1290.02         1080.02         0.56               1.00               25.09
+cl_3C_25C_h0.35      ucb90_steps reached_target            24.50     65.46         1319.98         1289.98         1199.98         0.58               1.00               25.09
+cl_3C_25C_h0.35     tri_adaptive reached_target            27.00     60.62         1470.05         1440.05         1350.05         0.49               0.99               25.09
+ cl_3C_35C_h1.0      no_derating reached_target            22.50     73.44         1290.00         1230.00         1200.00         1.00               1.00               35.22
+ cl_3C_35C_h1.0         fixed_80 reached_target            22.50     72.78         1260.00         1230.00         1170.00         0.80               0.80               35.22
+ cl_3C_35C_h1.0 measured_T_steps reached_target            25.50     58.19         1469.97         1409.97         1109.97         0.57               1.00               35.22
+ cl_3C_35C_h1.0 measured_T_early reached_target            25.50     56.90         1470.03         1380.03          630.03         0.53               1.00               35.22
+ cl_3C_35C_h1.0      ucb90_steps reached_target            25.50     57.95         1470.01         1410.01         1020.01         0.58               1.00               35.22
+ cl_3C_35C_h1.0     tri_adaptive reached_target            27.49     54.33         1590.00         1530.00            0.00         0.49               0.99               35.22
+cl_3C_35C_h0.35      no_derating reached_target            21.50     88.24         1230.00         1200.00         1140.00         1.00               1.00               35.22
+cl_3C_35C_h0.35         fixed_80 reached_target            21.50     87.24         1200.00         1170.00         1140.00         0.80               0.80               35.22
+cl_3C_35C_h0.35 measured_T_steps reached_target            24.50     70.14         1409.99         1379.99         1289.99         0.55               1.00               35.22
+cl_3C_35C_h0.35 measured_T_early reached_target            25.00     68.43         1440.02         1380.02         1200.02         0.53               1.00               35.22
+cl_3C_35C_h0.35      ucb90_steps reached_target            24.50     70.14         1409.99         1379.99         1289.99         0.55               1.00               35.22
+cl_3C_35C_h0.35     tri_adaptive reached_target            27.99     65.25         1619.99         1589.99         1529.99         0.45               0.99               35.22
+```

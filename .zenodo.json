@@ -1,0 +1,14 @@
+{
+  "title": "Cell-temperature forecasting, uncertainty calibration and risk-based current derating: code and results",
+  "upload_type": "software",
+  "description": "Code and processed results for a multi-dataset benchmark of lithium-ion cell-temperature forecasting (Oxford, CALCE CX2-4, PyBaMM), conformal uncertainty, exceedance-risk calibration and simulated risk-based current derating. Raw Oxford and CALCE data are not redistributed; see DATA.md.",
+  "license": "MIT",
+  "keywords": ["lithium-ion battery", "temperature forecasting", "conformal prediction", "thermal risk", "current derating", "PyBaMM"],
+  "creators": [
+    {"name": "<FAMILY NAME>, <GIVEN NAME>", "affiliation": "<AFFILIATION>"},
+    {"name": "Islam, Mainul", "affiliation": "<AFFILIATION>"}
+  ],
+  "related_identifiers": [
+    {"identifier": "<ARTICLE DOI>", "relation": "isSupplementTo", "resource_type": "publication-article"}
+  ]
+}

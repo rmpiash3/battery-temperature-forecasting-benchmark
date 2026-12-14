@@ -1,0 +1,28 @@
+{
+  "model": "adaptive gate h=300 s seed 42",
+  "std_scale": 1.0,
+  "r_proxy_ohm": 0.011132225047808097,
+  "ctrl_period_s": 30.0,
+  "soc0": 0.2,
+  "soc_target": 0.8,
+  "max_time_s": 10800,
+  "step_map": [
+    [
+      55.0,
+      0.5
+    ],
+    [
+      50.0,
+      0.65
+    ],
+    [
+      45.0,
+      0.8
+    ]
+  ],
+  "pybamm": "26.10.1.1",
+  "model_options": "SPMe, lumped thermal, Chen2020, upper cut-off 4.4 V, CasadiSolver safe dt_max 10 s",
+  "conformal_q90_C": 0.0850902357021816,
+  "ood_threshold": 1.5950251817703247,
+  "ambient_threshold_C": 28.100000381469727
+}

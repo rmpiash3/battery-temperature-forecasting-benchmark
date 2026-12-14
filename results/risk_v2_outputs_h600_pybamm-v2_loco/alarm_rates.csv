@@ -1,0 +1,6 @@
+eval_setting,n,n_actual_ge45,false_alarm_rate,miss_rate
+oxford_cross_val,40000,0,0.0,
+oxford_cross_test,40000,0,0.0,
+calce_cx2_external,3893,2199,0.0,0.0068212824010914054
+pybamm_calib,2848,1298,0.07935483870967742,0.174884437596302
+pybamm_test,2762,1195,0.11614550095724314,0.1790794979079498
